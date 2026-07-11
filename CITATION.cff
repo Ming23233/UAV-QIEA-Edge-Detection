@@ -1,8 +1,10 @@
 cff-version: 1.2.0
-title: "UAV-QIEA Edge Detection"
+title: "Code for Lightweight UAV Small-Object Detection with P2 Feature Representation and Candidate Screening"
 message: "If you use this code, please cite the associated manuscript and this repository."
 type: software
 authors:
+  - family-names: "Ma"
+    given-names: "Feihu"
   - family-names: "Lei"
     given-names: "Wuming"
   - family-names: "Gao"
@@ -18,6 +20,8 @@ license: MIT
 keywords:
   - UAV object detection
   - small object detection
+  - lightweight object detection
   - edge computing
+  - candidate screening
   - quantum-inspired evolutionary algorithm
   - YOLOX
